@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-Defense-Unicorns-Commercial
 
 includes:
-  - setup: https://raw.githubusercontent.com/defenseunicorns/uds-common/v1.33.1/tasks/setup.yaml
+  - setup: https://raw.githubusercontent.com/defenseunicorns/uds-common/v1.34.1/tasks/setup.yaml
   - build: ./build.yaml
 
 variables:
@@ -22,18 +22,18 @@ tasks:
         with:
           keycloak_group: /UDS Core/Admin
       - task: deploy-test-package
-      - cmd: ./uds zarf dev deploy --no-yolo --create-set VERSION=${VERSION}
+      - cmd: ./uds zarf dev deploy --connected=false --create-set VERSION=${VERSION}
 
   - name: deploy-test-package
     description: "deploy a Zarf package to test against"
     actions:
-      - cmd: ./uds zarf dev deploy --no-yolo
+      - cmd: ./uds zarf dev deploy --connected=false
         dir: ui/tests/packages/podinfo
-      - cmd: ./uds zarf dev deploy --no-yolo
+      - cmd: ./uds zarf dev deploy --connected=false
         dir: ui/tests/packages/podinfo-admin
-      - cmd: ./uds zarf dev deploy --no-yolo
+      - cmd: ./uds zarf dev deploy --connected=false
         dir: ui/tests/packages/podinfo-multi
-      - cmd: ./uds zarf dev deploy --no-yolo
+      - cmd: ./uds zarf dev deploy --connected=false
         dir: ui/tests/packages/annotated-package
 
   - name: e2e
@@ -43,7 +43,7 @@ tasks:
           docker run --rm --ipc=host --net=host \
             -e CI=true \
             --mount type=bind,source="$(pwd)/ui",target=/app \
-            mcr.microsoft.com/playwright:v1.65.0-jammy \
+            mcr.microsoft.com/playwright:v1.65.1-jammy \
             sh -c "
               cd /app &&
               npm install -g pnpm --ignore-scripts &&
