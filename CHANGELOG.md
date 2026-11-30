@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.6.3](https://github.com/defenseunicorns/uds-portal/compare/v0.6.2...v0.6.3) (2026-11-30)
+
+
+### Miscellaneous
+
+* **deps:** update application dependencies to v1.47.0 [security] ([#126](https://github.com/defenseunicorns/uds-portal/issues/126)) ([b663524](https://github.com/defenseunicorns/uds-portal/commit/b6635241a6eecf72051d97468b06caa38e9036e0))
+* **deps:** update application-deps ([#125](https://github.com/defenseunicorns/uds-portal/issues/125)) ([f46f825](https://github.com/defenseunicorns/uds-portal/commit/f46f825e453ef29120f32f0f19155f39116920cd))
+* **deps:** update support-deps ([#124](https://github.com/defenseunicorns/uds-portal/issues/124)) ([52c1fdd](https://github.com/defenseunicorns/uds-portal/commit/52c1fdd5d87ed8b8cc50e3664fff5482e9eede42))
+
 ## [0.6.2](https://github.com/defenseunicorns/uds-portal/compare/v0.6.1...v0.6.2) (2026-11-09)
 
 
