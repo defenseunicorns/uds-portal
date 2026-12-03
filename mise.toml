@@ -2,13 +2,13 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-Defense-Unicorns-Commercial
 
 [tools]
-hk = "2.14.0"
+hk = "2.15.0"
 "aqua:defenseunicorns/uds-cli" = "0.42.0"
 "aqua:google/addlicense" = "1.2.0"
 "aqua:k3d-io/k3d" = "5.9.0"
 go = "1.27.4"
 golangci-lint = "2.15.0"
-pnpm = "12.23.0"
+pnpm = "12.25.1"
 node = "26.13.1"
 "npm:prettier" = "3.10.1"
 pkl = "0.33.1"
