@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.4](https://github.com/defenseunicorns/uds-portal/compare/v0.6.3...v0.6.4) (2026-12-03)
+
+
+### Miscellaneous
+
+* **deps:** update support-deps ([#129](https://github.com/defenseunicorns/uds-portal/issues/129)) ([e5ac4d3](https://github.com/defenseunicorns/uds-portal/commit/e5ac4d3a63e968de20312d3fb0d31334f9f66dcd))
+
 ## [0.6.3](https://github.com/defenseunicorns/uds-portal/compare/v0.6.2...v0.6.3) (2026-11-30)
 
 
