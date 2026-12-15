@@ -49,6 +49,7 @@ jobs:
               - 'chart/**'
               - 'zarf.yaml'
               - 'mise.toml'
+              - 'tasks/test.yaml'
 
   unit:
     runs-on: ubuntu-latest
