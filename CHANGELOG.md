@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.6.4](https://github.com/defenseunicorns/uds-portal/compare/v0.6.3...v0.6.4) (2026-12-15)
+
+
+### Miscellaneous
+
+* **deps:** update application-deps ([#128](https://github.com/defenseunicorns/uds-portal/issues/128)) ([ab741b9](https://github.com/defenseunicorns/uds-portal/commit/ab741b9b1c22c482133ace5fe94a6f8a5ebd3d55))
+* **deps:** update support-deps ([#129](https://github.com/defenseunicorns/uds-portal/issues/129)) ([e5ac4d3](https://github.com/defenseunicorns/uds-portal/commit/e5ac4d3a63e968de20312d3fb0d31334f9f66dcd))
+* **deps:** update support-deps ([#131](https://github.com/defenseunicorns/uds-portal/issues/131)) ([87e3e10](https://github.com/defenseunicorns/uds-portal/commit/87e3e109c8a1467300326674214efe90e1a7ca46))
+* **deps:** update transitive cross-spawn to 7.1.2 ([#133](https://github.com/defenseunicorns/uds-portal/issues/133)) ([1d8156a](https://github.com/defenseunicorns/uds-portal/commit/1d8156aac2eea0aedeb68ad40da889a60b47d6fb))
+
 ## [0.6.3](https://github.com/defenseunicorns/uds-portal/compare/v0.6.2...v0.6.3) (2026-11-30)
 
 
