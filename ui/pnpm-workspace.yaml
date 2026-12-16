@@ -3,3 +3,7 @@
 
 allowBuilds:
   esbuild: false
+
+# Match the three-day npm cooldown and timestamp requirement in the uds-common Renovate preset.
+minimumReleaseAge: 4320
+minimumReleaseAgeIgnoreMissingTime: false
